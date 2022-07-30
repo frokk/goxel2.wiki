@@ -10,7 +10,7 @@ goxel2 provides a simplified vector3 library originally written by [topameng](ht
 - Set Value of the vector: `myVector:Set(x,y,z)` (defaults to 0)
 - Get Value of the vector: `myVector:Get()`
 - Clone the vector3: `myVector:Clone()`
-- Check if 2 vectors are equal: `myVector:Equals(other)`
+- Check if the vector is equal to `other` vector: `myVector:Equals(other)`
 - Multiply the vector by `q`: `myVector:Mul(q)`
 - Divide the vector by `d`: `myVector:Div(d)`
 - Add the `vb` vector to a vector: `myVector:Add(vb)`
