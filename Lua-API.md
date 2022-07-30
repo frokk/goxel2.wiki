@@ -24,5 +24,11 @@ The function doesn't give any errors when the positions are out of bound.
 GoxRemoveBoxAt(x, y, z)
 ```
 
-The function doesn't give any errors when the positions are out of bound.
+3. Set color:
+
+```lua
+GoxSetColor(r, g, b)
+```
+
+The function changes the color which will be used when calling functions like `GoxCreateBoxAt`, Note the function clamps the given r, g, b between 0 to 255.
 
