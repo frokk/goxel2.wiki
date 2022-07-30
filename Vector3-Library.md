@@ -1,4 +1,4 @@
-goxel2 provides vector3 library written by [topameng](https://github.com/topameng/CsToLua/blob/master/tolua/Assets/Lua/Vector3.lua) for his unity lua binding.
+goxel2 provides a simplified vector3 library originally written by [topameng](https://github.com/topameng/CsToLua/blob/master/tolua/Assets/Lua/Vector3.lua) for his unity lua binding.
 
 ### API
 
