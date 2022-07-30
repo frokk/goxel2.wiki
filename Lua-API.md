@@ -30,5 +30,7 @@ GoxRemoveBoxAt(x, y, z)
 GoxSetColor(r, g, b)
 ```
 
-The function changes the color which will be used when calling functions like `GoxCreateBoxAt`, Note the function clamps the given r, g, b between 0 to 255.
+The function changes the color which will be used when calling functions like `GoxCreateBoxAt`.
+
+**Note**: the function clamps the given r, g, b between 0 to 255.
 
